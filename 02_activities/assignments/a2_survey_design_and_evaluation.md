@@ -40,30 +40,42 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
-
-Describe the purpose of your survey:
+The number of your chosen topic: `#1`
 ```
-write your answer here...
+Describe the purpose of your survey:
+The purpose of this survey is to identify the key factors contributing to the recent rise in turnover among entry- and lower-level employees across departments in the company. The survey aims to assess employees' satisfaction, dig out sources of dissatisfaction, and gather insights on changes that could improve retention and overall workplace experience. The results will help HR figure out actionable improvements to better support employees and reduce turnover.
+
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Populaton: All entry- and lower-level employees of the company, including both current employees and those who have left within the past 12 months.
+
+Sampling Frame: HR database of all employees who are in entry- or lower-level positions in the past 12 months, including their employment status (current or former), department, role, and contact information (i.e. email address)
+
+Sampling Units: Individual employees (current or former)
+
+Observational Units: Individual emloyees or former emplotees who have responded to the survey
+
+Sampling Strategy: Stratified random sampling will be used to ensure employees from different parts of the company are properly represented. The sampling frame will be divided into strata based on department and employement status (i.e. current and former employees). Within each stratum, simple random sampling on individuals' selection. This helps to capture meaningful differences across departments and between current and former employees, we can conduct between-group comparisons and improve the precision of the overall estimates. Since time and resources are limited in business world, departments with highest turnover rates may be oversampled to ensure sufficient data for analysis and make more confident recommendations to cope with the causes of turnover.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your current employment status with the company? [Response options: I am currently employed in an entry- or lower-level position, I left the company within the last 6 months, I left the company between 6 to 12 months ago]
+
+On a 5‑point scale, please rate your level of satisfaction for Questions 2–5, and your level of agreement for Questions 6–7.
+2. Overall, how satisfied are you (or were you) with your job at this company? [Response options: Very dissatisfied, Dissatisfied, Neutral, Satisfied, Very satisfied]
+3. How satisfied are you with your compensation (salary, bonuses, and benefits) relative to your responsibilities? [Response options: Very dissatisfied, Dissatisfied, Neutral, Satisfied, Very satisfied]
+4. How would you rate your workload and work-life balance in your role? [Response options: Very poor, Poor, Fair, Good, Very good]
+5. How satisfied are you with the opportunities for career growth and advancement within the company? [Response options: Very dissatisfied, Dissatisfied, Neutral, Satisfied, Very satisfied]
+To what extent do you agree with the following statements:
+6.  "My direct manager provides the support and feedback I need to succeed in my role" [Response options: Strongly disagree, Disagree, Neither agree nor disagree, Agree, Strongly agree]
+7. "I feel (or felt) supported, respected and comfortable working with my colleagues in my department" [Response options: Strongly disagree, Disagree, Neither agree nor disagree, Agree, Strongly agree]
+8. How likely are you (were you) to stay with the company for the next 12 months, assuming nothing changes? [Response options: Very unlikely, Unlikely, Unsure, Likely, Very likely]
+9. What was or would be your primary reason for leaving the company? [Response options: Compensation and benefits, workload/work-life balance, Relationship with manager or team, Lack of career growth opportunities, Company culture or values, Job not matching expectations, Personal reasons (e.g. relocation, family, education), Other (open-ended)]
+10. What is one change the company could make that would most improve your satisfaction and likelihood of staying? [Response: open-ended]
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +83,119 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Probability sample using stratified sampling
+- 27 geographic strata, including provinces and most Census Metroplitan Areas (CMAs)
+- Sampling units were groups of telephone numbers linked to the same address (households)
+- One eligible person (age > 15) was randomly selected within each sampled household
+- Rejective sampling was used early in the process to reduce the number of non-volunteers, as volunteers are relatively rare
+- No proxy responses were permitted
+
+2. Sample size:
+- Field sample: around 50,000 households
+- Around 40,000 invitation letters sent for the electronic questionnaire
+- Target sample size: ~20,000 respondents
+- Final achieved sample: 16,149 completed interviews (excluding rejected respondents)
+
+3. Target population: All non-institutionalized persons aged 15+ living in private households in the 10 Canadian provinces:
+Excluding;
+- Residents of Yukon, Northwest Territories, Nunavut
+- Full-time institutional residents (e.g. long-term care, prisons)
+- Individual without a stable or reachable telephone number may also be unintentionally excluded
+
+4. Sampling frame:
+Based on Statistics Canada's common telephone frame, which indicates both landline and cellular numbers
+- Telephone numbers were linked to addresses using the Address Register (AR)
+- Groups of numbers associated with the same address formed a household unit
+- Phone numbers without AR link were still included to avoid undercoverage
+- Final sampling units were individuals selected from sampled households
+
+5. Survey mode(s):
+- Self-completed electronic questionnaire
+- Computer-assisted telephone interviewing (CATI)
+- Volunteers completed a longer interview, while non-volunteers were randomly assigned to either the long or short verion
+- Respondents could choose English or French
+
+6. Timeline:
+- Pilot surveys: February 19 to March 30, 2018
+- Main data collection: September 4 to December 28, 2018
+
+7. Response rate:
+Overall response rate: 41.9%
+
+8. Weights:
+Weighting involved multiple steps to ensure representativeness:
+- Initial design weights based on selection probability within each stratum
+- Adjustments for households with multiple phone numbers (higher chance of selection)
+- Nonresponse adjustments using auxilliary information to model response propensity
+- Person weights = household weight X the number of eligible household member (i.e. age 15+)
+- Adjustments for rejected sampling to account for dropped non-volunteers
+- Ranking ratio adjustments to align with external populaiton totals, including:
+    - Income distribution from 2017 Canadian Income Survey (CIS)
+    - Province X Age X Sex population counts
+    - Geographic stratum totals
+- Bootstrap weights were produced fror variance estimation
+
+9. Data processing:
+- Data captured via online questionnaire or CATI
+- Automatic and manual edits performed using the Social Survey Processing Environment (SSPE)
+- Perform Checking:
+    - Range and consistency checks
+    - Age vs birthdate verification
+    - Family relationship validation
+    - Flow edits to correct off-path responses
+- CATI system flagged errors in real time; unresolved issues were reviewed by head office
+- Coded Write-in response
+- Derived variables created for analysis, e.g. volunteer hours
+- Bootstrap weights used to estimate sampling variability
+- Perform Validation:
+    - Comparisons with previous GSS cycles
+    - Cross-tabulations
+    - Confrontation with external data sources
+
+10. Cleaning, imputation, etc:
+- Remove out-of-scope cases (e.g incorrect age, wrong phone number linkage)
+- Correct missing or inconsistent responses:
+    - Deterministic edits where possible
+    - Donor imputation (nearest-neighbour scoring method)
+    - Mean imputation when no suitable donor existed
+- Imputation followed a structured sequence:
+    - Income variables
+    - Formal volunteering variables
+    - Informal volunteering variables
+    - Donation and solicitation variables
+- 82% of respondent has income data supplemented by linking to T1 Family File (T1FF) tax records with consent
+
+11. Sources of error:
+- Sampling error: Standard sampling variability, bootstrap weights used to estimate it
+- Non-sampling error:
+    - Coverage error: Households without telephones, Incorrect phone-to-address linkages, PHone numbers not linked to AR
+    - Nonresponse error: at household and individual levels
+    - Measurement error: Recall bias, Social desirability bias (volunteering/donating)
+- Processing error from coding, editing, or imputation
+- Imputation error when filling missing values
+
+12. Limitations, known biases, etc:
+- Cannot generalize to all Canadians as Terroritories (YT, NT, NU) are excluded
+- Institutionalized populations excluded
+- Households without telephones not covered
+- First Nations Peoples living on reserve are underrepresented
+- High nonresponse rates with income questions
+- Self-reporting may inflate socially desirable behaviours, such as volunteering
+- Difficult to compare with previous cycles with the introduction of online mode in 2018
+
+13. Link to documentation and any additional sources used
+- https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+
+- https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1526823
+
+- https://www23.statcan.gc.ca/imdb/p3Instr.pl?Function=assembleInstr&a=1&lang=en&Item_Id=1183690 (www23.statcan.gc.ca in Bing)
+
+- https://www150.statcan.gc.ca/n1/pub/89-654-x/2018001/dp-td-eng.htm
+
+- https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip
+
+- https://volunteer.ca/data-on-giving-volunteering-and-participating-in-canada/
+
 ```
 
 ## Rubric
